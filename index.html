@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script defer src="app.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LogIn & Register </title>
+</head>
+
+<body>
+  <div class="container">
+        <div class="form-box-login">
+            <form id="loginForm">
+                <h1>Login</h1>
+                <div class="input-box">
+                    <input type="text" id="loginUsername" placeholder="Username" required>
+                    <i class="fas fa-user"></i>
+                    <div class="error-message" id="loginUsernameError"></div>
+                </div>
+                <div class="input-box">
+                    <input type="password" id="loginPassword" placeholder="Password" required>
+                    <i class="fas fa-lock"></i>
+                    <div class="error-message" id="loginPasswordError"></div>
+                </div>
+                <div class="forgot">
+                    <a href="#">Forgot Password?</a>
+                </div>
+                <button type="submit" class="btn">Login</button>
+                <p>Or Login with social platforms</p>
+                <div class="social-icons">
+                    <i class="fab fa-google" style="font-size: 24px; color: #4285F4; cursor: pointer;"></i>
+                    <i class="fab fa-facebook" style="font-size: 24px; color: #1877F2; cursor: pointer;"></i>
+                    <i class="fab fa-github" style="font-size: 24px; color: #333; cursor: pointer;"></i>
+                    <i class="fab fa-linkedin" style="font-size: 24px; color: #0077B5; cursor: pointer;"></i>
+                </div>
+            </form>
+        </div>
+
+       <!-- registraciayi axyusak -->
+        <div class="form-box-register">
+            <form id="registerForm">
+                <h1>Registration</h1>
+                <div class="input-box">
+                    <input type="text" id="registerUsername" placeholder="Username" required>
+                    <i class="fas fa-user"></i>
+                    <div class="error-message" id="registerUsernameError"></div>
+                </div>
+                <div class="input-box">
+                    <input type="email" id="registerEmail" placeholder="Email" required>
+                    <i class="fas fa-envelope"></i>
+                    <div class="error-message" id="registerEmailError"></div>
+                </div>
+                <div class="input-box">
+                    <input type="password" id="registerPassword" placeholder="Password" required>
+                    <i class="fas fa-lock"></i>
+                    <div class="error-message" id="registerPasswordError"></div>
+                    <ul class="password-requirements">
+                        <li id="length">Առնվազն 8 նիշ</li>
+                        <li id="uppercase">Առնվազն 1 մեծատառ</li>
+                        <li id="lowercase">Առնվազն 1 փոքրատառ</li>
+                        <li id="number">Առնվազն 1 թիվ</li>
+                        <li id="special">Առնվազն 1 հատուկ նիշ (!@#$%^&*)</li>
+                    </ul>
+                </div>
+                <button type="submit" class="btn">Register</button>
+                <p>Or Register with social platforms</p>
+                <div class="social-icons">
+                    <i class="fab fa-google" style="font-size: 24px; color: #4285F4; cursor: pointer;"></i>
+                    <i class="fab fa-facebook" style="font-size: 24px; color: #1877F2; cursor: pointer;"></i>
+                    <i class="fab fa-github" style="font-size: 24px; color: #333; cursor: pointer;"></i>
+                    <i class="fab fa-linkedin" style="font-size: 24px; color: #0077B5; cursor: pointer;"></i>
+                </div>
+            </form>
+        </div>
+        <div class="toggle-box">
+            <div class="toggle-panel-left">
+                <h1>Hello, Welcome</h1>
+                <p>Don't have an account?</p>
+                <button class="btn" id="registerBtn">Register</button>
+            </div>
+            <div class="toggle-panel-right">
+                <h1>Welcome Back!</h1>
+                <p>Already have an account?</p>
+                <button class="btn" id="loginBtn">Login</button>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
